@@ -1,0 +1,22 @@
+{
+  "name": "webpack-vite-interop-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "webpack --config webpack.config.cjs && vite build",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "toy-elements": "file:./toy-elements",
+    "vue": "3.5.30"
+  },
+  "devDependencies": {
+    "@module-federation/runtime": "2.9.7",
+    "@module-federation/vite": "1.26.0",
+    "@vitejs/plugin-vue": "6.0.8",
+    "playwright": "1.58.2",
+    "vite": "8.1.5",
+    "webpack": "5.105.4",
+    "webpack-cli": "6.0.1"
+  }
+}
